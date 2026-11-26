@@ -1,4 +1,4 @@
-<h3 align="center"> <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/WinUI.svg/3840px-WinUI.svg.png" width="160px" align="center" ><BR><BR>WinUI
+<h3 align="center"> <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/WinUI.svg/3840px-WinUI.svg.png" width="180px" align="center" ><BR><BR>WinUI
 <BR><BR>
   <img src="https://img.shields.io/badge/STATUS-FINALIZADO-39d3ff" alt="Status: FINALIZADO">
   <img src="https://img.shields.io/badge/PROJECT%20VERSION-1.0.0-0058ab" alt="Project version: 1.0.0">
