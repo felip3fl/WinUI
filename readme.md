@@ -1,7 +1,7 @@
-<h3 align="center"> <img src="https://raw.githubusercontent.com/felip3fl/felip3fl/d3fc7831c647a88ff79c6d6d8f1041014bb71028/Material/FL/FLmetroDefault.svg" width="160px" align="center" ><BR><BR>WinUI
+<h3 align="center"> <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/WinUI.svg/3840px-WinUI.svg.png" width="160px" align="center" ><BR><BR>WinUI
 <BR><BR>
-  <img src="https://img.shields.io/badge/STATUS-FINALIZADO-ff265c" alt="Status: FINALIZADO">
-  <img src="https://img.shields.io/badge/PROJECT%20VERSION-1.0.0-ff262f" alt="Project version: 1.0.0">
+  <img src="https://img.shields.io/badge/STATUS-FINALIZADO-39d3ff" alt="Status: FINALIZADO">
+  <img src="https://img.shields.io/badge/PROJECT%20VERSION-1.0.0-0058ab" alt="Project version: 1.0.0">
 <BR><BR>
 </h3>
 
